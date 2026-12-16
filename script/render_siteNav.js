@@ -27,7 +27,7 @@ let links = [
 
 for (let i = 0; i < links.length; i++)
 {
-    let path = `./${links[i].page}.html`;
+    let path = `../${links[i].page}.html`;
     let anchorElem = create_element("a", links[i].classes, undefined, links[i].text);
     anchorElem.setAttribute("href", path);
     siteNavParent.append(anchorElem);

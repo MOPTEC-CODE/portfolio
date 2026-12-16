@@ -9,128 +9,71 @@
     <link rel="stylesheet" href="./style/responsive.css">
     <script src="./script/portable.js" defer></script>
     <script src="./script/render_siteNav.js" defer></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
-
-    <!-- JS -->
-    <script src="./script/render_dev_log.js" defer></script>
-
-    <link rel="icon" type="image/png" href="image/meat-monochrome-favicon.ico">
-    <title>MOPTEC - DEVELOPER LOG</title>
+    <script src="./script/render_devLog.js" defer></script>
+    <title>MOPTEC - DEV LOG</title>
     <meta name="description" content="MOPTEC | Web Developer | Game Developer">
     <meta name="author" content="MOPSPEAR">
 </head>
 
 <body class="flex-row">
-    <header class="box">
+    <header class="panel">
         <!-- Logo -->
-        <div class="logo">
-            <img src="./image/logo.png">
+        <div class="logo-wrapper">
+            <img class="logo" src="./image/logo.png">
         </div>
         <!-- Site Navigation -->
         <nav id="siteNav" class="site-nav">
             <!-- Filled by render_siteNav.js -->
         </nav>
     </header>
-    <main class="main flex-col">
-        <div class="log flex-row">
-            <section class="log-output">
-                <h1 class="title">DEVLOG</h1>
-                <div class="controls flex-col box">
-                    <h2 class="title"><span class="muted">▽ ▽ </span>CHOOSE <span class="muted"> ▽ ▽</span></h2>
-                    <div class="categories grid">
-                        <button data-button-category="selector" id="type" data-category="type"
-                            class="custom-button category">TYPE</button>
-                        <button data-button-category="selector" id="year" data-category="year"
-                            class="custom-button category">YEAR</button>
-                        <button data-button-category="selector" id="month" data-category="month"
-                            class="custom-button category">MONTH</button>
+    <main id="main" class="main flex-col">
+        <h1 class="page-title">Devlog</h1>
+        <section class="panel">
+            <div class="heading-group">
+                <div class="orb"></div>
+                <h2 class="section-title">Choose</h2>
+            </div>
+            <div class="devlog-control">
+                <div id="typePanel" class="type">
+                    <h3>Type</h3>
+                    <div class="devlog-buttons">
+                        <button id="game" class="custom-button">Game</button>
+                        <!-- <button id="web" class="custom-button">Web</button> -->
                     </div>
-                    <div class="dropdown flex-row">
-                        <!-- PROJECT TYPE LIST -->
-                        <div id="dropdownMenuType" class="type dropdown-menu box grid display-none left">
-                            <button class="custom-button sub-button type" data-button-category="type"
-                                data-type="game">GAME</button>
-                            <button class="custom-button sub-button type disabled" data-button-category="type"
-                                data-type="web">WEB</button>
-                        </div>
-
-                        <!-- YEAR LIST -->
-                        <div id="dropdownMenuYear" class="dropdown-menu box grid display-none middle">
-                            <button class="custom-button sub-button year" data-button-category="year"
-                                data-year="2025">2025</button>
-                            <button class="custom-button sub-button year" data-button-category="year"
-                                data-year="2026">2026</button>
-
-                        </div>
-
-                        <!-- MONTH LIST -->
-                        <div id="dropdownMenuMonth" class="dropdown-menu box grid display-none right">
-                            <button class="custom-button sub-button month" data-button-category="month"
-                                data-month="01">January</button>
-                            <button class="custom-button sub-button month" data-button-category="month"
-                                data-month="02">February</button>
-                            <button class="custom-button sub-button month" data-button-category="month"
-                                data-month="03">March</button>
-                            <button class="custom-button sub-button month" data-button-category="month"
-                                data-month="04">April</button>
-                            <button class="custom-button sub-button month" data-button-category="month"
-                                data-month="05">May</button>
-                            <button class="custom-button sub-button month" data-button-category="month"
-                                data-month="06">June</button>
-                            <button class="custom-button sub-button month" data-button-category="month"
-                                data-month="07">July</button>
-                            <button class="custom-button sub-button month" data-button-category="month"
-                                data-month="08">August</button>
-                            <button class="custom-button sub-button month" data-button-category="month"
-                                data-month="09">September</button>
-                            <button class="custom-button sub-button month" data-button-category="month"
-                                data-month="10">October</button>
-                            <button class="custom-button sub-button month" data-button-category="month"
-                                data-month="11">November</button>
-                            <button class="custom-button sub-button month" data-button-category="month"
-                                data-month="12">December</button>
+                </div>
+                <div id="yearPanel" class="year">
+                    <div class="year">
+                        <h3>Year</h3>
+                        <div class="devlog-buttons">
+                            <button id="year-2025" class="custom-button">2025</button>
+                            <button id="year-2026" class="custom-button">2026</button>
+                            <button id="year-2027" class="custom-button">2027</button>
                         </div>
                     </div>
                 </div>
-        </div>
-        <section id="logOutput" class="projects flex-col">
-            <h2 class="title muted">
-                <span class="random-slash" data-count="22"></span>
-            </h2>
-            <div class="box included">
-                <h2 class="random-slash" data-count="15"></h2>
-                <ul>
-                    <li class="random-slash" data-count="17"></li>
-                </ul>
+                <div id="monthPanel" class="month">
+                    <h3>Month</h3>
+                    <div class="devlog-buttons">
+                        <button id="month-01" class="custom-button">January</button>
+                        <button id="month-02" class="custom-button">February</button>
+                        <button id="month-03" class="custom-button">March</button>
+                        <button id="month-04" class="custom-button">April</button>
+                        <button id="month-05" class="custom-button">May</button>
+                        <button id="month-06" class="custom-button">June</button>
+                        <button id="month-07" class="custom-button">July</button>
+                        <button id="month-08" class="custom-button">August</button>
+                        <button id="month-09" class="custom-button">September</button>
+                        <button id="month-10" class="custom-button">October</button>
+                        <button id="month-11" class="custom-button">November</button>
+                        <button id="month-12" class="custom-button">December</button>
+                    </div>
+                </div>
             </div>
-            <section class="project box flex-col">
-                <h2 class="title random-slash" data-count="35"></h2>
-                <section class="flex-col">
-                    <h3 class="random-slash hori-line" data-count="10"></h3>
-                    <div class="random-slash" data-count="1000"></div>
-                </section>
-                <section class="changes flex-col">
-                    <h3 class="random-slash hori-line" data-count="8"></h3>
-                    <h4 class="random-slash" data-count="12"></h4>
-                    <section class="sub-category flex-col">
-                        <h5 class="random-slash" data-count="12"></h5>
-                        <p class="muted">SLOW DOWN! YOU HAVE SCROLLED TOO FAR. GO BACK UP. ▲ ▲ ▲ </p>
-                        <ul>
-                            <li class="random-slash" data-count="20"></li>
-                            <li class="random-slash" data-count="15"></li>
-                        </ul>
-                    </section>
-                </section>
-            </section>
         </section>
-        </section>
-        </div>
+        <section id="log-area"></section>
     </main>
     <footer>
+        <p class="copyright">MOPTEC 2026</p>
     </footer>
 </body>
 

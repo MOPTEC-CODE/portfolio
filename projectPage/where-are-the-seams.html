@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- JS -->
+    <script src="../script/portable.js" defer></script>
+    <script src="../script/screenshotArea.js" defer></script>
+    <script src="../script/render_siteNav.js" defer></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="../style/main.css">
+    <link rel="stylesheet" href="../style/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" href="../image/meat-monochrome-favicon.ico">
+    <title>Where Are The Seams? | MOPTEC Portfolio</title>
+    <meta name="description" content="MOPTEC | Web Developer | Game Developer">
+    <meta name="author" content="mopspear">
+</head>
+
+<body class="flex-row">
+    <header class="panel">
+        <!-- Logo -->
+        <div class="logo-wrapper">
+            <img class="logo" src="../image/logo.png" alt="MOPTEC">
+        </div>
+        <!-- Site Navigation -->
+        <nav id="siteNav" class="site-nav">
+            <!-- Filled by render_siteNav.js -->
+        </nav>
+    </header>
+    <main class="main flex-col">
+        <h1 class="page-title">React Project</h1>
+
+        <section class="panel">
+            <div class="heading-group">
+                <div class="orb"></div>
+                <h2 class="section-title">Where Are The Seams?</h2>
+            </div>
+
+            <div class="log">
+                <section>
+                    <h3>Project Details</h3>
+                    <div class="prose">
+                        <p><strong class="project-link">Project Link:</strong> <a href="../project/seams/index.html"
+                                target="_blank" rel="noopener noreferrer">
+                                Where Are The Seams?
+                            </a></p>
+                        <p><strong>Made With:</strong> React, Vite, JavaScript, HTML, CSS, TypeScript</p>
+                    </div>
+                </section>
+
+                <section>
+                    <h3>Background</h3>
+                    <div class="prose">
+                        <p>
+                            Where Are The Seams? provides visual information about which developers worked on which
+                            games. As it currently stands, the project displays the most important developers who worked
+                            on the first six Final Fantasy games. By selecting one of the six titles, you can see a
+                            visual representation of which games each person worked on and what their role was. My
+                            intent is to help players understand why one game might feel different from another by
+                            showing this information. For example, a sudden shift in tone might be due to a different
+                            person working as director or scenario writer.
+                        </p>
+                        <p>
+                            This project is still a work in progress.
+                        </p>
+                    </div>
+                </section>
+                <section>
+                    <h3>Development</h3>
+                    <div class="prose">
+                        <p>
+                            The project was originally written in TypeScript and React. Learning both at the same time
+                            was a mistake, like learning to drive and learning to drive a car with a manual transmission
+                            at the same time. I had never done anything quite like this project, and I was being slowed
+                            down trying to rough everything out by always needing to assign types. I did end up learning
+                            TypeScript from this project, though. I also learned the importance of enforcing types in
+                            other projects (GameMaker) after I better understood the intent of TypeScript. I plan to use
+                            TypeScript in future projects and perhaps re-add it to this project.
+                        </p>
+                    </div>
+                </section>
+                <section>
+                    <h3>Features</h3>
+                    <div class="prose">
+                        <ul>
+                            <li>Uses React states and hooks.</li>
+                            <li>Separate pre-computed data layers to reduce complexity and increase speed (likely
+                                negligibly).</li>
+                            <li>When a game is chosen, hand-selected developers, the games they worked on, and their
+                                roles are displayed.</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p class="copyright">MOPTEC 2026</p>
+    </footer>
+</body>
+
+</html>

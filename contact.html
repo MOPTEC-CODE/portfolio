@@ -9,81 +9,76 @@
     <link rel="stylesheet" href="./style/responsive.css">
     <script src="./script/portable.js" defer></script>
     <script src="./script/render_siteNav.js" defer></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/png" href="image/meat-monochrome-favicon.ico">
     <title>MOPTEC - CONTACT</title>
     <meta name="description" content="MOPTEC | Web Developer | Game Developer">
     <meta name="author" content="MOPSPEAR">
 </head>
 
-<body class="flex-row">
-    <header class="box">
+<body>
+    <header class="panel">
         <!-- Logo -->
-        <div class="logo">
-            <img src="./image/logo.png">
+        <div class="logo-wrapper">
+            <img class="logo" src="./image/logo.png">
         </div>
         <!-- Site Navigation -->
         <nav id="siteNav" class="site-nav">
             <!-- Filled by render_siteNav.js -->
         </nav>
     </header>
-    <main class="main flex-col">
-        <h1>CONTACT</h1>
-        <section class="box portfolio">
-            <h2>
-                EMAIL
-            </h2>
-            <div class="email flex-col">
-                <section class="flex-col indent-content">
-                    <h3>Web-related inquiries</h3>
+
+    <main>
+        <h1 class="page-title">Contact</h1>
+        <section class="panel">
+            <div class="heading-group">
+                <div class="orb"></div>
+                <h2 class="section-title">Email</h2>
+            </div>
+            <div class="log">
+                <section class="">
+                    <h3>Web Inquiries</h3>
                     <email>nikuwebdeveloper@gmail.com</email>
                 </section>
-                <section class="flex-col indent-content">
-                    <h3>Game-related inquiries</h3>
+                <section class="">
+                    <h3>Game Inquiries</h3>
                     <email>mopspear@gmail.com</email>
                 </section>
             </div>
-
         </section>
-
-        <section class="box portfolio">
-            <h2>
-                LINKS
-            </h2>
-            <div class="cards grid">
-                <a href="https://github.com/MOPTEC-CODE" target="_blank" class="card flex-col">
+        <section class="panel">
+            <div class="heading-group">
+                <div class="orb"></div>
+                <h2 class="section-title">Links</h2>
+            </div>
+            <div class="cards">
+                <a href="https://github.com/MOPTEC-CODE" target="_blank" class="card silver">
                     <div class="wrapper">
                         <img src="./image/tile/github-thumb.jpg">
                     </div>
-                    <div class="description flex-col">
-                        <p>GITHUB</p>
-                        <p class="subtitle">MOPTEC.CODE</p>
+                    <div class="project-title-wrapper">
+                        <p class="project-title">GITHUB</p>
                     </div>
                 </a>
-                <a href="https://www.youtube.com/@moptec" target="_blank" class="card flex-col">
+                <a href="https://www.youtube.com/@moptec" target="_blank" class="card silver">
                     <div class="wrapper">
                         <img src="./image/tile/youtube-thumb.jpg">
                     </div>
-                    <div class="description flex-col">
-                        <p>YOUTUBE</p>
-                        <p class="subtitle">MOPTEC</p>
+                    <div class="project-title-wrapper">
+                        <p class="project-title">YOUTUBE</p>
                     </div>
                 </a>
-                <a href="https://www.instagram.com/moptec.games" target="_blank" class="card flex-col">
+                <a href="https://www.instagram.com/moptec.games" target="_blank" class="card silver">
                     <div class="wrapper">
-                        <img src="./image/tile/instagram-thumb.jpg">
+                        <img src="./image/tile/github-thumb.jpg">
                     </div>
-                    <div class="description flex-col">
-                        <p>INSTAGRAM</p>
-                        <p class="subtitle">MOPTEC.GAMES</p>
+                    <div class="project-title-wrapper">
+                        <p class="project-title">INSTAGRAM</p>
                     </div>
                 </a>
             </div>
         </section>
     </main>
     <footer>
+        <p class="copyright">MOPTEC 2026</p>
     </footer>
 </body>
 

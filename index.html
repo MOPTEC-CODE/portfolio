@@ -9,177 +9,167 @@
     <link rel="stylesheet" href="./style/responsive.css">
     <script src="./script/portable.js" defer></script>
     <script src="./script/render_siteNav.js" defer></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
-
-    <link rel="icon" type="image/png" href="image/meat-monochrome-favicon.ico">
-    <title>MOPTEC - HOME</title>
+    <title>MOPTEC - HOME / PORTFOLIO</title>
     <meta name="description" content="MOPTEC | Web Developer | Game Developer">
     <meta name="author" content="MOPSPEAR">
 </head>
 
-<body class="flex-row">
-    <header class="box">
+<body>
+    <header class="panel">
         <!-- Logo -->
-        <div class="logo">
-            <img src="./image/logo.png">
+        <div class="logo-wrapper">
+            <img class="logo" src="./image/logo.png">
         </div>
         <!-- Site Navigation -->
         <nav id="siteNav" class="site-nav">
             <!-- Filled by render_siteNav.js -->
         </nav>
     </header>
-    <footer class="footer">
-        <p>© MOPTEC 2026</p>
-    </footer>
-    <main class="main flex-col">
-        <h1>PORTFOLIO</h1>
 
-        <section class="box prose">
-            <h2 id="bio">
-                BIO<img id="materia" class="easter-egg materia" src="./image/easter_egg/materia-empty.png">
-            </h2>
+    <main>
+        <h1 class="page-title">Portfolio</h1>
+        <section class="panel">
+            <div class="heading-group">
+                <div class="orb"></div>
+                <h2 class="section-title">Developer Bio</h2>
+            </div>
+            <div class="prose justify">
+                <p>I am a freelance software developer. I specialize in two areas: web development and
+                    game development.</p>
 
-            <p class="justify">I am a freelance software developer. I specialize in two areas: web development and game
-                development.
-                For websites, I focus on easy to use websites that don't frustrate the user. I avoid
-                over-complicated design and avoid sacrificing usability for the sake of aesthetics. For games, I
-                focus on 2D retro-style graphics and gameplay. I try to balance an authentic retro feel with the
-                realities of modern game development and what a player expects today.</p>
-            <p>I am also known as <strong>mopspear</strong></p>
+                <p>For websites, I focus on easy to use websites that don't frustrate the user. I avoid
+                    over-complicated design and avoid sacrificing usability for the sake of aesthetics. For games, I
+                    focus on 2D retro-style graphics and gameplay. I try to balance an authentic retro feel with the
+                    realities of modern game development and what a player expects today.</p>
 
+                <p>I am also known as <strong>mopspear</strong>.</p>
+            </div>
         </section>
-        <section class="box portfolio">
-            <h2>
-                Professional Web Projects
-            </h2>
-            <div class="cards grid">
-                <a href="./poolercatholics.html" class="card flex-col">
+        <section class="panel">
+            <div class="heading-group">
+                <div class="orb"></div>
+                <h2 class="section-title">Professional Web Projects</h2>
+            </div>
+            <div class="cards">
+                <a href="./projectPage/pooler-catholics.html" class="card silver">
                     <div class="wrapper">
                         <img src="./image/tile/corpus-christi-catholic-church-thumb.jpg">
                     </div>
-                    <div class="description flex-col">
-                        <p>CORPUS CHRISTI</p>
-                        <p>CATHOLIC CHURCH</p>
+                    <div class="project-title-wrapper">
+                        <p class="project-title">Corpus Christi Catholic Church</p>
                     </div>
                 </a>
-                <a href="./ololpw.html" class="card flex-col">
+                <a href="./projectPage/our-lady-of-lourdes.html" class="card silver">
                     <div class="wrapper">
                         <img src="./image/tile/our-lady-of-lourdes-catholic-church-thumb.jpg">
                     </div>
-                    <div class="description flex-col">
-                        <p>OUR LADY OF LOURDES</p>
-                        <p>CATHOLIC CHURCH</p>
+                    <div class="project-title-wrapper">
+                        <p class="project-title">O.L. of Lourdes Catholic Church</p>
                     </div>
                 </a>
-                <a href="./carmelofsavannah.html" class="card flex-col">
+                <a href="./projectPage/our-lady-of-confidence.html" class="card silver">
                     <div class="wrapper">
                         <img src="./image/tile/our-lady-of-confidence-carmelite-monastery-thumb.jpg">
                     </div>
-                    <div class="description flex-col">
-                        <p>OUR LADY OF CONFIDENCE</p>
-                        <p>CARMELITE MONASTERY</p>
+                    <div class="project-title-wrapper">
+                        <p class="project-title">O.L. of Confidence Carmelite Monastery</p>
                     </div>
                 </a>
             </div>
         </section>
-        <section class="box portfolio">
-            <h2>
-                Personal React Web Projects
-            </h2>
+        <section class="panel">
+            <div class="heading-group">
+                <div class="orb"></div>
+                <h2 class="section-title">React Web Projects</h2>
+            </div>
             <div class="cards grid">
-                <a href="./tekbro.html" class="card flex-col">
+                <a href="./projectPage/tekworld-monsters-codex.html" class="card silver">
                     <div class="wrapper">
                         <img src="./image/tile/tekbro-thumb.png">
                     </div>
-                    <div class="description flex-col">
-                        <p>TEKWORLD MONSTERS</p>
-                        <p>CODEX</p>
+                    <div class="project-title-wrapper">
+                        <p class="project-title">Tekworld Monsters Codex</p>
                     </div>
                 </a>
-                <a href="./where-are-the-seams.html" class="card flex-col">
+                <a href="./projectPage/where-are-the-seams.html" class="card silver">
                     <div class="wrapper">
                         <img src="./image/tile/seams-thumb.png">
                     </div>
-                    <div class="description flex-col">
-                        <p>WHERE ARE</p>
-                        <p>THE SEAMS?</p>
+                    <div class="project-title-wrapper">
+                        <p class="project-title">Where are the Seams?</p>
                     </div>
                 </a>
-                <a href="./backlog.html" class="card flex-col">
+                <a href="./projectPage/accruevg.html" class="card silver">
                     <div class="wrapper">
                         <img src="./image/tile/accrue-vg.jpg">
                     </div>
-                    <div class="description flex-col">
-                        <p>Accrue VG</p>
+                    <div class="project-title-wrapper">
+                        <p class="project-title">Accrue VG</p>
                     </div>
                 </a>
-                <a href="./react-tic-tac-toe.html" class="card flex-col">
+                <a href="./projectPage/tic-tac-react-tutorial.html" class="card silver">
                     <div class="wrapper">
                         <img src="./image/tile/tic-thumb.png">
                     </div>
-                    <div class="description flex-col">
-                        <p>TIC-TAC-REACT</p>
-                        <p>TUTORIAL</p>
+                    <div class="project-title-wrapper">
+                        <p class="project-title">Tic-Tac-React Tutorial</p>
                     </div>
                 </a>
             </div>
         </section>
-        <section class="box portfolio">
-            <h2>
-                Game Projects
-            </h2>
+        <section class="panel">
+            <div class="heading-group">
+                <div class="orb"></div>
+                <h2 class="section-title">Game Projects</h2>
+            </div>
             <div class="cards grid">
-                <a href="https://youtu.be/yOaB87L8Geg?si=N_B2lC_znJAie2oG" target="_blank" class="card flex-col">
+                <a href="https://youtu.be/y4rNLqreDvA?si=l7wZ_VDYwLzygBSw" target="_blank" class="card silver">
                     <div class="wrapper">
                         <img src="./image/tile/revenge_thumb.png">
                     </div>
-                    <div class="description flex-col">
-                        <p>Revenge of the</p>
-                        <p class="subtitle">PETSCII Robots</p>
+                    <div class="project-title-wrapper">
+                        <p class="project-title">Revenge of the PETSCII Robots</p>
                     </div>
                 </a>
-                <a href="https://www.youtube.com/watch?v=3MgTPRJXxus" target="_blank" class="card flex-col">
+                <a href="https://www.youtube.com/watch?v=3MgTPRJXxus" target="_blank" class="card silver">
                     <div class="wrapper">
                         <img src="./image/tile/momo-thumb.png">
                     </div>
-                    <div class="description flex-col">
-                        <p>Momo's Starlight</p>
+                    <div class="project-title-wrapper">
+                        <p class="project-title">Momo's Starlight</p>
                     </div>
                 </a>
-                <a href="https://www.youtube.com/watch?v=-MrL3zzcqpw" target="_blank" class="card flex-col">
+                <a href="https://www.youtube.com/watch?v=-MrL3zzcqpw" target="_blank" class="card silver">
                     <div class="wrapper">
                         <img src="./image/tile/bow-void-stern-thumb.png">
                     </div>
-                    <div class="description flex-col">
-                        <p>BOW > VOID > STERN</p>
+                    <div class="project-title-wrapper">
+                        <p class="project-title">BOW > VOID > STERN</p>
                     </div>
                 </a>
             </div>
         </section>
-        <section class="box portfolio">
-            <h2>
-                Certifications
-            </h2>
+        <section class="panel">
+            <div class="heading-group">
+                <div class="orb"></div>
+                <h2 class="section-title">Certifications</h2>
+            </div>
             <div class="cards grid">
                 <a href="https://www.freecodecamp.org/certification/nikuwebdeveloper/responsive-web-design"
-                    target="_blank" class="card flex-col">
+                    target="_blank" class="card silver">
                     <div class="wrapper">
                         <img src="./image/tile/freecodecamp-thumb.jpg">
                     </div>
-                    <div class="description flex-col">
-                        <p>Freecodecamp</p>
-                        <p class="subtitle">Responsive Web Design</p>
+                    <div class="project-title-wrapper">
+                        <p class="project-title">Responsive Web Design</p>
                     </div>
                 </a>
             </div>
         </section>
-
     </main>
-
+    <footer>
+        <p class="copyright">MOPTEC 2026</p>
+    </footer>
 </body>
 
 </html>

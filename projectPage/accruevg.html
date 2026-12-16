@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- JS -->
+    <script src="../script/portable.js" defer></script>
+    <script src="../script/screenshotArea.js" defer></script>
+    <script src="../script/render_siteNav.js" defer></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="../style/main.css">
+    <link rel="stylesheet" href="../style/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" href="./image/meat-monochrome-favicon.ico">
+    <title>AccrueVG | MOPTEC Portfolio</title>
+    <meta name="description" content="MOPTEC | Web Developer | Game Developer">
+    <meta name="author" content="mopspear">
+</head>
+
+<body class="flex-row">
+    <header class="panel">
+        <!-- Logo -->
+        <div class="logo-wrapper">
+            <img class="logo" src="../image/logo.png" alt="MOPTEC">
+        </div>
+        <!-- Site Navigation -->
+        <nav id="siteNav" class="site-nav">
+            <!-- Filled by render_siteNav.js -->
+        </nav>
+    </header>
+    <main class="main flex-col">
+        <h1 class="page-title">React Project</h1>
+
+        <section class="panel">
+            <div class="heading-group">
+                <div class="orb"></div>
+                <h2 class="section-title">AccrueVG</h2>
+            </div>
+
+            <div class="log">
+                <section>
+                    <h3>Project Details</h3>
+                    <div class="prose">
+                        <p><strong class="project-link">Project Link:</strong> <a href="../project/backlog/index.html" target="_blank"
+                                rel="noopener noreferrer">
+                                AccrueVG
+                            </a></p>
+                        <p><strong>Made With:</strong> React, Vite, JavaScript, HTML, CSS</p>
+                    </div>
+                </section>
+
+                <section>
+                    <h3>Background</h3>
+                    <div class="prose">
+                        <p>
+                            AccrueVG is a personal web project that contains a record of my completed or uncompleted
+                            video games, known as a “backlog.” The project also contains a list of various video game
+                            accomplishments that I find notable from my time spent playing video games. None of this is
+                            very important when it comes to my own pride, but I want a record for myself that I can
+                            combine with necessary front-end web developer skills.
+                        </p>
+                    </div>
+                </section>
+                <section>
+                    <h3>Development</h3>
+                    <div class="prose">
+                        <p>
+                            I was unhappy with the previous site I had been using to keep track of my backlog. I felt
+                            like it offered too many features. I wanted more of a simple list, so I decided to create my
+                            own.
+                        </p>
+                        <p>
+                            The main issue I encountered was finding a suitable API. Nothing worked for my specific
+                            situation, so I used a mock API instead. I have JSON data hosted elsewhere that I fetch. I
+                            also had a design issue where I wanted to expand each entry by clicking on it. During this
+                            time, I accidentally expanded each entry by setting its CSS class to “expanded.” This ended
+                            up looking better and making more sense. I decided that this extra feature, albeit small,
+                            was unnecessary, so it was removed.
+                        </p>
+                    </div>
+                </section>
+                <section>
+                    <h3>Features</h3>
+                    <div class="prose">
+                        <ul>
+                            <li>Uses effect, state, and fetch to retrieve and store data from a self-hosted mock API.
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p class="copyright">MOPTEC 2026</p>
+    </footer>
+</body>
+
+</html>
